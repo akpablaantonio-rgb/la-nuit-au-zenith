@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - La Nuit au Zénith</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <!-- Éléments d'animation -->
+    <div class="animation-container">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+        <div class="circle circle-4"></div>
+    </div>
+
+    <!-- Contenu principal -->
+    <div class="main-content">
+        <!-- Header -->
+        <div class="header fade-in-slow">
+            <h1 class="main-title">La Nuit au Zénith</h1>
+            <p class="subtitle">Menu de la Soirée</p>
+        </div>
+
+        <!-- Menu Container -->
+        <div class="menu-container fade-in">
+            <!-- Entrées -->
+            <section class="menu-section scroll-reveal">
+                <h2 class="menu-category">Entrées</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Salade César</h3>
+                            <span class="menu-price">2 500 F</span>
+                        </div>
+                        <p class="menu-description">Laitue, œuf, blanc de poulet</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Salade Avocat Crevette</h3>
+                            <span class="menu-price">2 500 F</span>
+                        </div>
+                        <p class="menu-description">Laitue, crevette, avocat</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Salade Macédoine</h3>
+                            <span class="menu-price">3 000 F</span>
+                        </div>
+                        <p class="menu-description">Pomme de terre, carotte, œuf</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Entrée Chaude</h3>
+                            <span class="menu-price">3 000 F</span>
+                        </div>
+                        <p class="menu-description">Gésier, haricot, pomme de terre</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Salade Salem</h3>
+                            <span class="menu-price">3 000 F</span>
+                        </div>
+                        <p class="menu-description">Choux, carotte, pomme de terre, haricot, concombre, viande, œuf</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Spaghetti -->
+            <section class="menu-section scroll-reveal">
+                <h2 class="menu-category">Spaghetti</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Spaghetti Simple</h3>
+                            <span class="menu-price">1 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Spaghetti Composé</h3>
+                            <span class="menu-price">1 500 F</span>
+                        </div>
+                        <p class="menu-description">Blanc ou rouge</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Spaghetti Crémé</h3>
+                            <span class="menu-price">1 500 F / 2 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Spaghetti Salem</h3>
+                            <span class="menu-price">2 000 F</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Viandes -->
+            <section class="menu-section scroll-reveal">
+                <h2 class="menu-category">Viandes</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Pintade</h3>
+                            <span class="menu-price">7 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Poulet</h3>
+                            <span class="menu-price">6 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Steak</h3>
+                            <span class="menu-price">5 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Poisson</h3>
+                            <span class="menu-price">3 500 F / 7 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Lapin</h3>
+                            <span class="menu-price">10 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-accomp">
+                        <p><strong>Accompagnements :</strong> Pomme sautée, Ablo, Akpan, Petit pois, Jardinière de légumes, Attiéké</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Omelettes -->
+            <section class="menu-section scroll-reveal">
+                <h2 class="menu-category">Omelettes</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Œuf au Plat</h3>
+                            <span class="menu-price">500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Œuf Brouillé</h3>
+                            <span class="menu-price">700 F</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Brochettes -->
+            <section class="menu-section scroll-reveal">
+                <h2 class="menu-category">Brochettes</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Brochette</h3>
+                            <span class="menu-price">500 F</span>
+                        </div>
+                        <p class="menu-description">Viande ou gésier</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Choukouya</h3>
+                            <span class="menu-price">5 000 F</span>
+                        </div>
+                        <p class="menu-description">Bœuf, Pintade, Poulet ou Lapin</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Fast Food & Pizzas -->
+            <section class="menu-section scroll-reveal">
+                <h2 class="menu-category">Fast Food</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Club Sandwich</h3>
+                            <span class="menu-price">2 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Chicken Cheese</h3>
+                            <span class="menu-price">2 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Sandwich Salem</h3>
+                            <span class="menu-price">1 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Shawarma Poulet</h3>
+                            <span class="menu-price">2 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Shawarma Viande</h3>
+                            <span class="menu-price">1 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Burger</h3>
+                            <span class="menu-price">1 500 F</span>
+                        </div>
+                    </div>
+                </div>
+                <h3 class="menu-subcategory">Pizzas</h3>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Pizza Margherita</h3>
+                            <span class="menu-price">3 500 F</span>
+                        </div>
+                        <p class="menu-description">Tomate, fromage, origan, olive noire</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Pizza Reine</h3>
+                            <span class="menu-price">4 500 F</span>
+                        </div>
+                        <p class="menu-description">Tomate, jambon, fromage, olive noire, filet d'anchois</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Pizza Royal</h3>
+                            <span class="menu-price">5 500 F</span>
+                        </div>
+                        <p class="menu-description">Tomate, jambon, fromage, olive noire, gruyère, champignon, œuf, origan, crème fraîche</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Plats Composés -->
+            <section class="menu-section scroll-reveal">
+                <h2 class="menu-category">Plats Composés</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Djinkoumé</h3>
+                            <span class="menu-price">2 500 F</span>
+                        </div>
+                        <p class="menu-description">Avec poulet ou pintade</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Pâte</h3>
+                            <span class="menu-price">2 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Fufu</h3>
+                            <span class="menu-price">3 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Couscous</h3>
+                            <span class="menu-price">2 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Riz Blanc</h3>
+                            <span class="menu-price">3 000 F</span>
+                        </div>
+                        <p class="menu-description">Sauce arachide, poisson frais ou sauce graine</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Attiéké / Alloco / Akpan</h3>
+                            <span class="menu-price">3 000 F</span>
+                        </div>
+                        <p class="menu-description">Poisson braisé ou poulet mayo</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Riz au Gras</h3>
+                            <span class="menu-price">2 000 F / 2 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Riz Cantonais / Curry</h3>
+                            <span class="menu-price">2 500 F / 3 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Pinon</h3>
+                            <span class="menu-price">2 500 F / 3 000 F</span>
+                        </div>
+                        <p class="menu-description">Adokoumé ou ailerons</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Frite + Cuisse de Poulet + Salade</h3>
+                            <span class="menu-price">3 500 F / 5 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Koliko + Brochette + Salade</h3>
+                            <span class="menu-price">2 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Sifio</h3>
+                            <span class="menu-price">3 000 F / 7 000 F</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Boissons Chaudes -->
+            <section class="menu-section scroll-reveal">
+                <h2 class="menu-category">Boissons Chaudes</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Thé au Gingembre</h3>
+                            <span class="menu-price">500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Thé Indien</h3>
+                            <span class="menu-price">500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Thé Salem</h3>
+                            <span class="menu-price">1 000 F</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Café -->
+            <section class="menu-section scroll-reveal">
+                <h2 class="menu-category">Café</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Nescafé</h3>
+                            <span class="menu-price">400 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Café Moulu</h3>
+                            <span class="menu-price">1 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Café au Lait</h3>
+                            <span class="menu-price">1 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Expresso</h3>
+                            <span class="menu-price">1 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Cappuccino</h3>
+                            <span class="menu-price">2 000 F</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Vins -->
+            <section class="menu-section scroll-reveal">
+                <h2 class="menu-category">Vins</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Calvet Blanc</h3>
+                            <span class="menu-price">7 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Calvet Rouge</h3>
+                            <span class="menu-price">6 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Calvet Rosé</h3>
+                            <span class="menu-price">7 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Duchesse de Berry</h3>
+                            <span class="menu-price">10 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Baron de Beynac Blanc</h3>
+                            <span class="menu-price">3 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Baron de Beynac Rouge</h3>
+                            <span class="menu-price">3 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Rico de Solar Blanc</h3>
+                            <span class="menu-price">3 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Rico de Solar Rouge</h3>
+                            <span class="menu-price">3 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Mucho Mas</h3>
+                            <span class="menu-price">6 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Freixenet</h3>
+                            <span class="menu-price">6 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Muscador</h3>
+                            <span class="menu-price">5 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Verre de Vin</h3>
+                            <span class="menu-price">1 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>L'Odalet</h3>
+                            <span class="menu-price">9 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Longchamps Rouge</h3>
+                            <span class="menu-price">7 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Longchamps Blanc</h3>
+                            <span class="menu-price">8 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Scarlett Dark</h3>
+                            <span class="menu-price">8 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Royal Chevalier</h3>
+                            <span class="menu-price">16 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>JP Chenet</h3>
+                            <span class="menu-price">8 000 F</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Produits BB -->
+            <section class="menu-section scroll-reveal">
+                <h2 class="menu-category">Produits BB</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Awooyo</h3>
+                            <span class="menu-price">800 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Lager</h3>
+                            <span class="menu-price">800 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Pils</h3>
+                            <span class="menu-price">700 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Beaufort</h3>
+                            <span class="menu-price">800 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Guinness</h3>
+                            <span class="menu-price">800 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>DJL</h3>
+                            <span class="menu-price">600 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>DJP</h3>
+                            <span class="menu-price">600 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Cocktail</h3>
+                            <span class="menu-price">400 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Coca-Cola</h3>
+                            <span class="menu-price">400 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>XXL</h3>
+                            <span class="menu-price">800 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Sprite</h3>
+                            <span class="menu-price">400 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Malta</h3>
+                            <span class="menu-price">500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Dopel</h3>
+                            <span class="menu-price">700 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Castel</h3>
+                            <span class="menu-price">700 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Eau Minérale</h3>
+                            <span class="menu-price">300 F</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Produits Importés -->
+            <section class="menu-section scroll-reveal">
+                <h2 class="menu-category">Produits Importés</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Desperado</h3>
+                            <span class="menu-price">1 500 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Heineken</h3>
+                            <span class="menu-price">1 200 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Ice</h3>
+                            <span class="menu-price">1 200 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Orijin</h3>
+                            <span class="menu-price">600 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Sunset Energy</h3>
+                            <span class="menu-price">800 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Vody</h3>
+                            <span class="menu-price">800 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Red Bull</h3>
+                            <span class="menu-price">1 000 F</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Whisky -->
+            <section class="menu-section scroll-reveal">
+                <h2 class="menu-category">Whisky</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Grant's</h3>
+                            <span class="menu-price">15 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Black Label</h3>
+                            <span class="menu-price">25 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Martini</h3>
+                            <span class="menu-price">15 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Baileys</h3>
+                            <span class="menu-price">18 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Jack Daniel's</h3>
+                            <span class="menu-price">20 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Hennessy</h3>
+                            <span class="menu-price">35 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Jägermeister</h3>
+                            <span class="menu-price">16 000 F</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>JB</h3>
+                            <span class="menu-price">17 000 F</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Shisha -->
+            <section class="menu-section scroll-reveal">
+                <h2 class="menu-category">Shisha</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Shisha</h3>
+                            <span class="menu-price">3 000 F</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section class="menu-section scroll-reveal contact-section">
+                <h2 class="menu-category">Nous Contacter</h2>
+                <div class="contact-info">
+                    <p>
+                        <strong>Téléphone :</strong> <a href="tel:+22872464842">+228 72 46 48 42</a>
+                    </p>
+                </div>
+            </section>
+
+            <!-- Back -->
+            <div class="back-section scroll-reveal">
+                <a href="/" class="back-button">← Retour à l'accueil</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer fade-in-slow">
+        <p>&copy; 2026 La Nuit au Zénith. Tous droits réservés.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - La Nuit au Zénith</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="background">
+        <div class="overlay"></div>
+        <div class="content fade-in">
+            <h1>Menu de La Nuit au Zénith</h1>
+            <div class="menu">
+                <h2>Entrées</h2>
+                <ul>
+                    <li>Foie gras maison</li>
+                    <li>Salade de chèvre chaud</li>
+                </ul>
+                <h2>Plats principaux</h2>
+                <ul>
+                    <li>Filet mignon sauce au poivre</li>
+                    <li>Saumon grillé aux herbes</li>
+                    <li>Risotto aux champignons</li>
+                </ul>
+                <h2>Desserts</h2>
+                <ul>
+                    <li>Tarte au citron meringuée</li>
+                    <li>Mousse au chocolat</li>
+                </ul>
+                <h2>Boissons</h2>
+                <ul>
+                    <li>Vin rouge sélection</li>
+                    <li>Cocktail signature</li>
+                    <li>Eau minérale</li>
+                </ul>
+            </div>
+            <a href="index.html" class="back-btn">Retour à l'accueil</a>
+        </div>
+    </div>
+</body>
+</html>

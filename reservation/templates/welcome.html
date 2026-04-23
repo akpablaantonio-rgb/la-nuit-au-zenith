@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenue - La Nuit au Zénith</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <!-- Éléments d'animation -->
+    <div class="animation-container">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+        <div class="circle circle-4"></div>
+    </div>
+
+    <!-- Contenu principal -->
+    <div class="main-content">
+        <!-- Header -->
+        <div class="header fade-in-slow">
+            <h1 class="main-title">La Nuit au Zénith</h1>
+        </div>
+
+        <!-- Message de bienvenue -->
+        <div class="welcome-container fade-in">
+            <div class="welcome-card scroll-reveal">
+                <div class="success-icon">✓</div>
+                <h2 class="welcome-title">Réservation Confirmée</h2>
+                <p class="welcome-message">
+                    Nous vous accueillons avec impatience à La Nuit au Zénith
+                </p>
+                <p class="welcome-subtitle">
+                    Préparez-vous pour une soirée inoubliable d'élégance et de prestige
+                </p>
+                
+                <div class="features">
+                    <div class="feature">
+                        <span class="feature-icon">🎭</span>
+                        <p>Soirée Prestigieuse</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">✨</span>
+                        <p>Ambiance Classique</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">🍾</span>
+                        <p>Menu Raffiné</p>
+                    </div>
+                </div>
+
+                <a href="/menu" class="menu-button zoom-on-hover">
+                    Voir le Menu
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer fade-in-slow">
+        <p>&copy; 2026 La Nuit au Zénith. Tous droits réservés.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
